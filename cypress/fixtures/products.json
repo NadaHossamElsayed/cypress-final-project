@@ -1,0 +1,16 @@
+{
+  "products": [
+    {
+      "name": "Combination Pliers"
+    },
+    {
+      "name": "Bolt Cutter"
+    }
+  ],
+  "productFilters": {
+    "categories": ["Hand Tools"],
+    "priceRanges": [
+      { "min": 0, "max": 200 }
+    ]
+  }
+}

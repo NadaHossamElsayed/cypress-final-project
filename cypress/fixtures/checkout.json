@@ -1,0 +1,11 @@
+{
+  "shippingAddresses": [
+    {},
+    {
+      "address": "123 Main St",
+      "city": "Alexandria",
+      "postcode": "21500",
+      "country": "Egypt"
+    }
+  ]
+}

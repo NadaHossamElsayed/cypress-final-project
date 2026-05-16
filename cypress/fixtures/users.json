@@ -1,0 +1,15 @@
+{
+  "validUsers": [
+    {
+      "email": "admin@practicesoftwaretesting.com",
+      "password": "welcome01"
+    }
+  ],
+  "invalidUsers": [
+    {
+      "email": "invalid_user_nada@gmail.com",
+      "password": "wrongpassword123",
+      "expectedError": "Invalid email or password"
+    }
+  ]
+}

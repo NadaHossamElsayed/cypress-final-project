@@ -1,0 +1,29 @@
+{
+  "name": "cypress-practicesoftwaretesting",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Cypress BDD Automation Framework for Practice Software Testing",
+  "main": "index.js",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run"
+  },
+  "keywords": [
+    "cypress",
+    "cucumber",
+    "bdd",
+    "automation",
+    "testing"
+  ],
+  "author": "Nada Hossam",
+  "license": "ISC",
+  "dependencies": {},
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^21.0.3",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.3",
+    "cypress": "^13.13.0"
+  },
+  "cypress-cucumber-preprocessor": {
+    "stepDefinitions": "cypress/support/step_definitions/**/*.js"
+  }
+}
